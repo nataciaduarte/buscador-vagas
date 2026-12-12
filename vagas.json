@@ -1,5 +1,505 @@
 [
  {
+  "id": "6000456314",
+  "titulo": "Estágio: Recepção",
+  "empresa": null,
+  "local": "Taquara, Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000456314?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:27:07Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "recepcionar os clientes, agendar e confirmar as consultas, controlar e organizar a agenda, manter contato com os clientes via telefone e whatsapp"
+ },
+ {
+  "id": "6000455648",
+  "titulo": "Estágio: Recepção",
+  "empresa": null,
+  "local": "Freguesia (Jacarepaguá), Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000455648?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:26:55Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "cadastrar os pacientes no sistema, prestar atendimento aos clientes (presencial e telefônico), solicitar autorizações para os convênios dos pacientes, realizar a cobrança dos procedimentos, prestar suporte nas demais atividades da área"
+ },
+ {
+  "id": "6000445677",
+  "titulo": "Estágio de Finanças - Presencial, Centro - Rj",
+  "empresa": "iBlue Consulting",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445677?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:27Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "A iBlue Somos uma empresa de tecnologia inovadora em expansão, especializada na implementação de soluções digitais, no modelo 100% ágil, com sede no Rio de Janeiro, filiais em São Paulo e no Paraná, com operações em todo Brasil. Aqui transformamos pessoas e empresas através do digital e você está prestes a dar um passo importante na sua trajetória profissional, fazendo parte de times de alta performance e atuando em projetos de transformação digital com as maiores empresas do Brasil. Temos a di…"
+ },
+ {
+  "id": "6000445806",
+  "titulo": "Estágio Gestão de Riscos",
+  "empresa": "Oportunidades Petros",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445806?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:27Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Oportunidade no Setor de Gestão de Riscos da Petros Você está cursando (Economia, Administração, Matemática, Estatística, Engenharia) a partir do 4° período? Temos uma proposta para você: Setor de Gestão de Riscos está com uma vaga aberta de Estágio. Responsabilidades e atribuições Ao fazer parte da equipe, você terá como desafios: - Acompanhar as movimentações nas carteiras e seus impactos no risco e no enquadramento; - Gerar e analisar os relatórios de risco de mercado e de liquidez; - Simula…"
+ },
+ {
+  "id": "6000445549",
+  "titulo": "Estagiário Full Stack - Back End",
+  "empresa": "IRH Consultoria",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445549?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:26Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "DEV estamos contratando um Estagiário Empresa no segmento de prestação de serviços no segmento de Consultoria e Empreendimentos, na zona sul do RJ. Local: FLAMENGO/RJ Tipo de contratação: ESTÁGIO Estagiário Full Stack - Back End Conhecimentos de Back End: - Java 8 - Spring boot - Hibernate - MySQL Connector - Maven - Spring Security/JWT - RabbitMQ - HATEOS - JPA - Swagger Formação: Superior na área de tecnologia ( a partir 4º período ou Curso técnico ) Salário: R$ 1.500,00 Benefícios: Seguro de…"
+ },
+ {
+  "id": "6000445606",
+  "titulo": "Estagiário(a) Técnico(a) Manutenção - Fábrica",
+  "empresa": "Ambev",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445606?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:26Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Nossa gente aqui na Ambev sonha GRANDE Somos milhares de apaixonados pelo que fazemos. Nosso maior objetivo é inovar no setor de bebidas com a maior qualidade e diversidade possível, para que você possa brindar qualquer ocasião escolhendo o que mais gosta! A nossa Cultura é focada em construir um ambiente inclusivo e colaborativo, onde as pessoas possam ser o melhor delas mesmas! Gente é o nosso maior ativo, afinal sabemos que investir no potencial de nossos colaboradores é trazer ainda mais qu…"
+ },
+ {
+  "id": "6000445547",
+  "titulo": "Estagiário Full Stack - Front End",
+  "empresa": "IRH Consultoria",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445547?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:26Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "DEV, estamos contratando! Estagiário Full Stack - Front End Empresa no segmento de prestação de serviço na segmento da Saúde e Segurança. Local: FLAMENGO/RJ Contratação: Estagio Conhecimentos de Front End -Java 8 Spring boot Hibernate MySQL Connector Maven Spring Security/JWT RabbitMQ HATEOS JPA Swagger Formação: Superior na área de tecnologia ( a partir 4º período ou Curso técnico ) Salário: R$ 1.500,00 Benefícios: Seguro de vida VR - no valor de 32,00 por dia útil VT Carga horária = 06hs por …"
+ },
+ {
+  "id": "6000445463",
+  "titulo": "Estagiario de Privacidade e Protecao de Dados",
+  "empresa": "Flamengo",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445463?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:25Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Reconhecido por ter a maior torcida do mundo, com mais de 42 milhões de apaixonados, o Flamengo também conquistou centenas de títulos em diversas modalidades entre futebol e esportes olímpicos ao longo de sua história centenária. Hoje, após um árduo trabalho de reestruturação, o Rubro-Negro tornou-se uma das marcas de maior credibilidade no cenário nacional, atraindo grandes parceiros comerciais e investindo pesado em infraestrutura e recursos humanos - tanto nas equipes esportivas como nas adm…"
+ },
+ {
+  "id": "6000445060",
+  "titulo": "Estágio Suporte Técnico",
+  "empresa": "Grupo WL",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000445060?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:22Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Quer trabalhar em um dos maiores ecossistemas da área de saúde do Brasil? Somos um grupo de empresas especializadas em soluções em TI e comprometidas em oferecer agilidade e excelência para nossos clientes. Com 3 unidades de serviços especializados - Sulwork, Hammer Consult e Unidac. COMOS SERÁ O SEU DIA CONOSCO? - Realizar suporte técnico remoto. - Acessar computadores remotamente e auxiliar os usuários em atividades de T.I acompanhar chamados registrar chamados no sistema. - Atividades de sup…"
+ },
+ {
+  "id": "6000444918",
+  "titulo": "Estagiário - Design Gráfico - Niterói",
+  "empresa": "Conexão Talento",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444918?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:21Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Conexão Talento contrata para seu cliente \" Estagiário(a) em Design Gráfico\" Responsabilidades e atribuições Você vai produzir vídeos, posts, propostas comerciais auxiliando a diretoria, criar novas formas de divulgar a empresa, ajudar a diretoria com ideias criativas a se aproximar dos clientes. Irá trabalhar com Facebook e Instagram, Edições e Gravações de Vídeos, produzir e criar post e artes. Ahh importante falar que somos uma empresa que está crescendo muuito! Por isso você será uma parte …"
+ },
+ {
+  "id": "6000444991",
+  "titulo": "Estágio - Área Administrativa",
+  "empresa": null,
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444991?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:21Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Requisitos: Não é necessário experiência na área. Cursando Moda ou Administração (a partir do 3º período). Conhecimento de informática e ferramentas de internet, incluindo redes sociais. Ser organizado, dinâmico, responsável, educado e simpático. Atividades: Atendimento online (telefone, WhatsApp, site e plataformas de e-commerce). Vendas e organização de estoque. Despacho de mercadorias (separação, montagem de pedidos e despachos). Organização do escritório em geral. BENEFÍCIOS:  Vale Transpor…"
+ },
+ {
+  "id": "6000444778",
+  "titulo": "Zee Now - Estágio Comercial (Rj)",
+  "empresa": "Zee.Dog Group",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444778?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:20Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Buscamos estudantes proativos, comunicativos, com bom relacionamento interpessoal, facilidade para trabalhar em equipe e excelente escrita. Responsabilidades e atribuições - Atuar com toda a parte da área comercial conhecendo a rotina ganhando experiência e conhecimento; - Efetuar cadastro e realizar monitoramento do sistema interno; - Realizar contato com fornecedores; - Dar suporte ao time comercial e de operações; - Criar e administrar experiências positivas em todos os pontos de contato com…"
+ },
+ {
+  "id": "6000444675",
+  "titulo": "Estagiário(a) de E-commerce Ux",
+  "empresa": "Abra Cadabra & Abra Casa",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444675?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:19Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Nascemos de um sonho. O sonho de uma pessoa que foi crescendo até transbordar para muitas outras. Colaboradores, cocriadores, pessoas sonhando e criando juntas com coragem e determinação há mais de 30 anos! A Abra estNosso time de E-commerce está crescendo e estamos à procura de pessoas que sejam inovadoras, focadas em resultado, amem tecnologia e tenham foco no cliente para compor nosso time! Responsabilidades e atribuições Nosso Estagiário(a) de E-commerce UX é uma peça chave para a organizaç…"
+ },
+ {
+  "id": "6000444523",
+  "titulo": "Ensino Médio - Técnico em Informática",
+  "empresa": "Futura Estágios",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444523?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:18Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Atividade:Call center, relacionado a area de cobrança Noções e Habilidades necessárias para concorrer a vaga: - Pacote Office - Internet Semestre/Ano: 1º Ano em diante Horário de Estágio: A combinar Turnos que o aluno pode estar estudando para participar da vaga: Manhã / Noite Localização da Oportunidade: Bairro: Centro Cidade: Rio de Janeiro Estado: RJ Possibilidade de deslocamento para a vaga: - Morar na cidade da oportunidade e Depender de uma condução - Bolsa Auxílio - 650,00/Mês- Auxílio T…"
+ },
+ {
+  "id": "6000444319",
+  "titulo": "Estágio em Comunicação Interna & Cultura",
+  "empresa": "Raiz Educação",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444319?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:17Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "A Raiz está crescendo! O time de Comunicação Interna & Cultura está ON e buscando um novo talento para desenvolver! Responsabilidades e atribuições - Produção de comunicados para o público interno, utilizando o Adobe Ilustrator e/ ou Canva; - Suporte ao planejamento das ações de endomarketing e engajamento; - Apoio aos eventos e campanhas internas; - Interface com os demais setores da organização. Requisitos e qualificações - Cursando: Publicidade e Propaganda, Jornalismo, Relações Públicas ou …"
+ },
+ {
+  "id": "6000444343",
+  "titulo": "Estágio Design Gráfico",
+  "empresa": "Equilíbrio Indústria e comércio",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444343?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:17Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Formação e Experiências Requeridas: - Cursando Faculdade de marketing, publicidade ou áreas em afim - Conhecimento de ferramentas como Photoshop, Ilustrador e Corel Draw! Descrição do Cargo / Responsabilidades: - Apoio na criação de artes gráficas para impressos em geral; - Auxílio no desenvolvimento de logos, banners e outros materiais. informações adicionais: Tipo de vaga: Meio período, Aprendiz, Estágio / Trainee Horas de meio período: 42 por semana Salário: R$900,00 - R$1.000,00 por mês Ben…"
+ },
+ {
+  "id": "6000444411",
+  "titulo": "Estagiário Técnico em Elétrica e Mecânica",
+  "empresa": "Grupo SERES",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444411?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:17Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Nível: Estagiário Escolaridade: Ensino médio técnico - Cursando Tipo de contrato: Estagiário Jornada de trabalho: Segunda a sexta das 08:00 às 15:00 Disponibilidade para home-office Benefícios: Vale transporte, Vale Alimentação ou Refeição, Plano de saúde, Plano odontológico, Descontos em empresas parceiras, Seguro de vida Responsabilidades e Experiências desejáveis: Apoiar nas rotinas administrativas da área de Serviços com foco no Mercado Marítimo; Controlar os treinamentos técnicos; Revisar …"
+ },
+ {
+  "id": "6000444014",
+  "titulo": "Estágio em Cinema / Audiovisual - 59022",
+  "empresa": "Fundação Movimento Universitário de Desenvolvimento Econômico e Social - MUDES",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000444014?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:14Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "AGÊNCIA DE COMUNICAÇÃO SELECIONA ESTUDANTES DE CINEMA, 4º AO 6º PERÍODO, OU PRODUÇÃO AUDIOVISUAL, 2º OU 3º PERÍODO, PARA OPORTUNIDADE DE ESTÁGIO. ATIVIDADES: EDIÇÃO DE VÍDEOS UTILIZANDO O SOFTWARE ADOBE PREMIERE, FILMAGENS E RELATÓRIOS DE CRIAÇÕES REALIZADAS E A SEREM REALIZADAS. HORÁRIO: 12H ÀS 18H LOCAL: TIJUCA OFERECE R$ 1500  AUXÍLIO-TRANSPORTE  VALE LANCHE (R$ 13/DIA) IMPRESCINDÍVEL: CONHECIMENTO EM EDIÇÃO DE VÍDEOS, EFEITOS, IMPLEMENTAÇÃO DE ANIMAÇÕES INTERESSADOS DEVERÃO DEVERÃO REALIZAR…"
+ },
+ {
+  "id": "6000443994",
+  "titulo": "Estagiário em Suporte Técnico",
+  "empresa": "CTC",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443994?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:13Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Buscamos ESTAGIÁRIO EM SUPORTE TÉCNICO para atuar em um dos nossos clientes, alocado no Centro do Rio de Janeiro. Aqui você aprenderá e ajudará a solucionar problemas dos usuários referentes à tecnologia, como: Instalação e configurações de softwares; Manutenção de equipamentos; Auxiliar nas resoluções de dúvidas dos usuários. Responsabilidades e atribuições Seu dia a dia :) - Facilidade em efetuar a instalação e configuração de sistemas operacionais, softwares, serviços disponibilizados e test…"
+ },
+ {
+  "id": "6000443939",
+  "titulo": "Estágio em Psicologia ou Administração",
+  "empresa": "Margus Consultoria e Treinamento",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443939?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:13Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Necessário estar cursando o ensino superior em Psicologia ou Administração a partir do 2º período. Possuir fácil acesso à Copacabana. Atividades: Auxiliar nas seguintes atividades: Divulgação de vagas; Triagem de currículos; Agendamento de entrevistas; Definição de perfil; Ações de Endomarkeng; Suporte a equipe de Treinamento e Desenvolvimento; Elaboração de materiais; Apoio na organização e logística de treinamentos. Requisitos: Perfil comunicativo; dinâmico; proativo; Diferencial ter realizad…"
+ },
+ {
+  "id": "6000443940",
+  "titulo": "Estágio em Programação",
+  "empresa": "OWSE - Objects Web & Software Engineering",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443940?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:13Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Para esta vaga buscamos pessoas com algum conhecimento em programação para web utilizando a tecnologia Java ou que tenham enorme vontade e disposição para aprender. Você atuará na elaboração de documentação técnica, construção de software web, criação e execução de planos de teste. REQUISITOS NECESSÁRIOS: - Cursando Ensino Superior em áreas relacionadas a TI; - Bom relacionamento interpessoal; - Boa comunicação verbal e escrita. CONHECIMENTOS DESEJÁVEIS: - Tecnologias server-side como Spring; -…"
+ },
+ {
+  "id": "6000443748",
+  "titulo": "Estágio em Infraestrutura (Helpdesk)",
+  "empresa": "MYCAPITAL CONTROLE DE INVESTIMENTOS LTDA",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443748?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:12Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Oportunidade de estágio para a nossa área de Infraestrutura (Helpdesk) Buscamos um estagiário que resida na cidade de Niterói-RJ (ou localidades próximas), para fornecer apoio no suporte \"helpdesk\" aos colaboradores da empresa (todos atuam em home-office). A vaga é para trabalho em home-office. Porém, sempre que necessário, o profissional deverá comparecer ao escritório da empresa, no Centro de Niterói. O estagiário irá atuar realizando: - Suporte aos usuários via Microsoft Teams e Outlook; - A…"
+ },
+ {
+  "id": "6000443765",
+  "titulo": "Estágio em Publicidade e Propaganda, Comunicação",
+  "empresa": "Margus Consultoria e Treinamento",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443765?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:12Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Necessário estar cursando o ensino superior em Publicidade e Propaganda, Comunicação Social ou Jornalismo entre o 3º e 6º período. Possuir fácil acesso à Campo Grande. Atividades: Auxiliar no gerenciamento das redes mídias sociais aumentando o engajamento e trabalhando juntamente com o setor comercial para captação de Leads para converter esses Leads em venda; Discutir briefings, auxiliar na elaboração do planejamento criativo de campanhas, criar temas e planejar roteiro de vídeos; Apresentar r…"
+ },
+ {
+  "id": "6000443663",
+  "titulo": "Estágio em Psicologia",
+  "empresa": "Fundação Movimento Universitário de Desenvolvimento Econômico e Social",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443663?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:11Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "ATIVIDADES: - ACOMPANHAR OS ALUNOS EM SALA DE AULA; - AUXILIAR NAS PESQUISAS DE COMPORTAMENTO DOS ALUNOS EM SALA DE AULA; - AJUDAR NA ORGANIZAÇÃO DE ATIVIDADES DA ÁREA, SUPERVISIONAR E ORIENTAR AS CRIANÇAS Horário: 07:00 ÀS 13:00H OFERECE BOLSA DE R$ 800  AUXÍLIO-TRANSPORTE  VR(200,00 MENSAIS)  REFEIÇÃO NO LOCAL LOCAL: ILHA DO GOVERNADOR - JARDIM GUANABARA NECESSÁRIO: TER CURSADO ALGUMA DISCIPLINA SOBRE PSICOLOGIA ESCOLAR E/OU EDUCAÇÃO ESPECIAL PESSOAS INTERESSADAS FAVOR ATUALIZAR CADASTRO E CA…"
+ },
+ {
+  "id": "6000443539",
+  "titulo": "Estágio em Pedagogia - Projeto Social - 61904",
+  "empresa": "Fundação Movimento Universitário de Desenvolvimento Econômico e Social",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443539?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:10Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Fundação sem fins lucrativos busca estudantes de PEDAGOGIA, 2º ao 5º período, para estagiar em seu projeto social. Atividades: Aplicar oficinas socioeducativas para adolescentes e jovens voltadas para o mundo do trabalho. Local: Rio de Janeiro - RJ Horário: 4h diárias a combinar - segunda a sexta Oferece bolsa de R$ 600  VT  vale-refeição/alimentação (R$ 15/dia) Imprescindível: Ter interesse em estagiar em projeto social; conhecimento de pacote Office Tipo de vaga: Meio período, Estágio / Train…"
+ },
+ {
+  "id": "6000443371",
+  "titulo": "Estágio em Infraestrutura de Ti",
+  "empresa": "Mindtek Inteligência e Tecnologia",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443371?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:09Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Sobre a empresa: Na Mindtek trabalhamos com as mais avançadas tecnologias. Somos Especialistas e queremos fortalecer o nosso time. Estamos em busca de um Estagiário de Infraestrutura. Qual é o desafio? Auxiliar no suporte da infraestrutura da rede de dados e telefonia, manutenção nos equipamentos (desktop, notebook e impressoras), suporte e orientação aos usuários, gestão de demandas de TI/Follow Up. Para isso, é necessário: Cursar ensino superior em: Análise e Desenvolvimento de Sistemas, Enge…"
+ },
+ {
+  "id": "6000443410",
+  "titulo": "Estágio em Design Gráfico",
+  "empresa": "Grupo Kriativa",
+  "local": "Copacabana, Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443410?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:09Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Descrição do Cargo / Responsabilidades: - Auxiliar em produção de logos; - Auxiliar na criação de artes; - Auxiliar na produção de material gráfico. Formação e experiências desejáveis: - Cursando superior em Designer Gráfico ou áreas relacionadas - Conhecimento em plataformas de edição. Forma de Trabalho: Presencial Bairro: Copacabana Cidade: Rio de Janeiro Benefícios: - Vale Transporte Horário de Expediente: De segunda a sexta-feira das 10:00 às 17:00 (com 01:00 de almoço) Bolsa Auxílio: R$ 1.…"
+ },
+ {
+  "id": "6000443249",
+  "titulo": "Assistente Administrativo em Gestão Escolar",
+  "empresa": "Instituto ZEHAN",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000443249?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:08Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Somos uma empresa que oferece sistemas online de gestão escolar para uso em secretarias e coordenações de escolas e cursos, mediante a assinatura de acesso. Estamos buscando um profissional que atue junto à nossa equipe de implantação de novas contas. Esse profissional irá trabalhar preparando a conta de cada novo cliente que adquirir nossa assinatura. Para isso, deverá inserir os dados da escola e configurar o sistema para o uso inicial. Detalhamento da vaga: Posição: Atividades de Apoio Admin…"
+ },
+ {
+  "id": "6000442636",
+  "titulo": "Estágio em Administração ou Recursos Humanos",
+  "empresa": "CF CONTABILIDADE",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442636?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:03Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Escritório Contábil, contrata: Cargo: estágio em Departamento Pessoal Descrição do Cargo / Responsabilidades: Auxiliar nas rotinas de DP com: Férias; Rescisões; Admissões; Folha da Pagamento. Formação e experiências desejáveis: Cursando Administração ou Gestão de Recursos Humanos. Forma de Trabalho: Presencial Bairro: Vila da Penha Cidade: Rio de Janeiro Horário de Expediente: De segunda à sexta feira, de 08h às 14h ou de 12h às 18h ambos com pausa de 15 minutos. Bolsa Auxílio: R$ 1.000,00 Tipo…"
+ },
+ {
+  "id": "6000442624",
+  "titulo": "Estágio em Eletrônica Nível Técnico",
+  "empresa": "AS3 Engenharia",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442624?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:03Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Somos uma Empresa de engenharia jovem, localizada no bairro de Quintino, Rio de Janeiro. Atuamos em todo o território Nacional com soluções de engenharia para as áreas de Manutenção, Energia, Digitalização e Automação. Acreditamos que as melhores soluções em inovação são aquelas que facilitam a vida das indústrias e dos seus profissionais. Se você já se imaginou trabalhando em um lugar em constante inovação, colaboração e crescimento A AS3 é o seu lugar! Hoje, buscamos um(a) Estagiário em Eletr…"
+ },
+ {
+  "id": "6000442519",
+  "titulo": "Estagiário Técnico em Química",
+  "empresa": "POLIMIX CONCRETO LTDA ",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442519?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:02Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Ø Auxiliar a área de qualidade conhecendo toda a rotina para obter experiência e conhecimento da profissão. Ø Auxiliar nas operações do laboratório de controle de qualidade e análises físico-químicas. Ø Fazer análises de controle de qualidade, análises físico-químicas, de titulação, perda por secagem, granulometria, filtração, etc., de matérias-primas e produtos. Ø Registrar os resultados das análises em documentos/planilhas. Ø Auxiliar na elaboração de certificados de análise. Ø Prestar apoio …"
+ },
+ {
+  "id": "6000442410",
+  "titulo": "Estagiário de Desenvolvimento Web",
+  "empresa": "Infinix Tecnologia",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442410?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:02Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Estágio em Programação Sua oportunidade de ingressar no mundo da tecnologia! Estamos buscando um(a) estagiário(a) em programação para se juntar à nossa equipe dinâmica e inovadora. Se você é apaixonado(a) por tecnologia, tem habilidades em JavaScript, Python, Git, GitHub e gosta de consumir APIs e criar código documentado e limpo, essa vaga é para você! Sobre a vaga: - Bolsa Auxílio: R$ 1.000,00 a 1.500,00 - Vale Transporte: R$ 9,80 por dia - Horário: Das 09:00 às 16:00, com 1 hora de almoço * …"
+ },
+ {
+  "id": "6000442352",
+  "titulo": "Estágio Auxiliar de Saúde Bucal",
+  "empresa": "Clinica Marcio Cardoso Ortodontia Estética",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442352?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:01Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Preparar o consultório para os procedimentos, organizando instrumentos e materiais necessários. Auxiliar o dentista durante os atendimentos clínicos, passando instrumentos e materiais conforme solicitado. Orientar e acolher os pacientes antes e após os procedimentos, garantindo uma experiência agradável e tranquila. Manter o controle de estoque de materiais e insumos odontológicos. Realizar a higienização e esterilização dos instrumentos e equipamentos utilizados. Auxiliar na administração do c…"
+ },
+ {
+  "id": "6000442245",
+  "titulo": "Estágio em Estética (37546)",
+  "empresa": "Divulga Vagas Consultoria",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442245?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:00Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Descrição da Vaga: Apoio em Massagem modeladora; Design sobrancelha; limpeza de pele. Requisitos: Cursando: Técnico em Estética (Com formação prevista a partir de 06/2026) Escolaridade Mínima: Ensino Médio Jornada de Trabalho: De segunda á sexta das 10h00 às 16h00 Benefícios: Vale Transporte ($ 8,20/dia)  Seguro de vida"
+ },
+ {
+  "id": "6000442248",
+  "titulo": "Estágio em Nutrição - Jacarepaguá e Taquara",
+  "empresa": "Divulga Vagas Consultoria",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442248?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:00Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Descrição da Vaga: Área Comercial: - Orientação nutricional aos clientes - Elaboração de cartilhas e materiais didáticos - Participação de projetos internos em materno infantil, vegetarianismo, nutrição esportiva e saúde da mulher - Aprendizado sobre suplementos, tecnologia dos alimentos e tendências de mercado - Participação em ações de parcerias externas Área de Qualidade: - Acompanhamento de toda a cadeia da mercadoria (entrada/armazenamento/fracionamento/exposição) - Elaboração de material …"
+ },
+ {
+  "id": "6000442246",
+  "titulo": "Estagio Arquitetura e Urbanismo ou Design de Interiores",
+  "empresa": "Divulga Vagas Consultoria",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442246?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:00Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Descrição da Vaga: Atendimento ao cliente para apresentar projetos e produtos para ambientes infantis - Auxiliar no desenvolvimento e detalhamento de projeto Requisitos: cursando: ARQUITETURA E URBANISMO ou DESIGN DE INTERIORES Escolaridade Mínima: Ensino Superior Jornada de Trabalho: segunda a sexta das 10h as 16h Benefícios: Auxilio transporte"
+ },
+ {
+  "id": "6000442227",
+  "titulo": "Estágio em Estética (28756)",
+  "empresa": "Divulga Vagas Consultoria",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442227?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:17:00Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Descrição da Vaga: Acompanhar a Dra nos atendimentos, Auxiliar nos procedimentos estéticos após treinamento, Realizar massagens Relaxante e Estética, após treinamento Requisitos: Técnico Estética ou Massoterapia (com formação prevista a partir de 06/2025) Escolaridade Mínima: Ensino Médio Jornada de Trabalho: Segunda á sexta 09h00 às 15h00 Benefícios: Auxilio transporte  Seguro de vida"
+ },
+ {
+  "id": "6000442066",
+  "titulo": "Estágio em Marketing - Foco em Design",
+  "empresa": "Recruta com Propósito",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442066?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:59Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Você é estudante e adora transformar ideias em peças visuais criativas? Então essa oportunidade é para você! No dia a dia, você vai: - Criar peças gráficas (online e offline) para campanhas, materiais institucionais e ações de divulgação; - Apoiar na identidade visual de eventos (internos e externos); - Acompanhar os resultados das campanhas e ofertas, ajudando a otimizar o desempenho dos materiais; - Ter contato direto com fornecedores, agências, gráficas e produtoras. O que buscamos em você: …"
+ },
+ {
+  "id": "6000442109",
+  "titulo": "Vaga para Projetista - Área de Projetos",
+  "empresa": "World Net do Brasil",
+  "local": "Barra da Tijuca, Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000442109?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:59Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Estamos em busca de um(a) Projetista para atuar na área de Projetos da nossa empresa, com foco na documentação técnica em AutoCAD. O(a) profissional será responsável por transformar conceitos e soluções em desenhos técnicos detalhados, garantindo a padronização, clareza e qualidade dos projetos desenvolvidos. Responsabilidades: - Elaborar, revisar e atualizar projetos técnicos em AutoCAD; - Produzir plantas, diagramas e esquemas técnicos conforme as normas e padrões da empresa; - Apoiar a equip…"
+ },
+ {
+  "id": "6000441167",
+  "titulo": "Estágio em Departamento Pessoal - 1",
+  "empresa": "KMI- Agente de Integração",
+  "local": "Barra da Tijuca, Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000441167?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:52Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Área de atuação: Departamento Pessoal Funções: Auxiliar no controle de ponto eletrônico; apoio no processo de admissão e demissão; organização de documentos de funcionários; conferência de atestados e justificativas; auxílio na rotina de benefícios; arquivamento e atualização de informações no sistema; e demais atividades administrativas relacionadas ao setor de DP. Horário de trabalho: Segunda a sexta 10:00 às 16:00 Bolsa: 1.000,00  auxílio transporte Requisitos: - Estar cursando curso técnico…"
+ },
+ {
+  "id": "6000440620",
+  "titulo": "Estagiário de Marketing",
+  "empresa": "01.229.958/0001-11",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440620?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:48Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Estamos em busca de um(a) Estagiário(a) de Marketing criativo(a), proativo(a) e com vontade de aprender para apoiar nossas ações de comunicação e fortalecimento da marca. Essa é uma excelente oportunidade para desenvolver habilidades práticas e crescer profissionalmente. Tipo de vaga: Estágio Duração do contrato: 45 dias Pagamento: R$1.500,00 por mês Benefícios: - Vale-alimentação - Vale-refeição - Vale-transporte"
+ },
+ {
+  "id": "6000440607",
+  "titulo": "Estagiário na Área Técnica em Administração de Empresas - Centro - Sem Experiência",
+  "empresa": "Vencer Recursos Humanos",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440607?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:47Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Consultoria de Recursos Humanos busca profissional Estagiário na área Técnica em Administração de Empresas em Rio de Janeiro (Centro). A Vencer Recursos Humanos é uma empresa especializada em soluções de gestão de pessoas. Oferecemos serviços de recrutamento, seleção e consultoria em recursos humanos. Responsabilidades: Suporte ao atendimento a clientes, contato com clientes, abertura de contas, esclarecimento de dúvidas e apoio às rotinas administrativas. Atuações anteriores em Estagiário em G…"
+ },
+ {
+  "id": "6000440598",
+  "titulo": "Estagiária em Departamento Pessoal",
+  "empresa": "Albuquerque Engenharia em Construção a Seco Ltda.",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440598?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:47Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "VAGA - ESTAGIÁRIO EM DEPARTAMENTO PESSOAL Pré-requisitos: - Cursando superior em Administração / Contabilidade / RH; - Experiência anterior em rotinas administrativas de RH/DP (será diferencial); - Pacote Office intermediário. Principais atividades a desenvolver: - Suporte ao gestor de Recursos Humanos; - Suporte às rotinas de RH e Departamento Pessoal; - Rotinas de controle de ponto; - Rotinas de benefícios; - Controle de vencimento de exames periódicos; - Controle de vencimento de treinamento…"
+ },
+ {
+  "id": "6000440389",
+  "titulo": "Estagio de Ti- 82573",
+  "empresa": "FUNDAÇÃO MUDES",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440389?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:46Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "empresa no segmento de tecnologia seleciona estudantes de tecnologia da informação/ análise e desenvolvimento de sistemas/ ciências da computação/ e tecnologia em análise e desenvolvimento de sistemas, do 1º e 2º período, para estágio. atividades: - acompanhar o banco de dados da empresa; - auxiliar na manutenção dos equipamentos de informática; - auxiliar na programação de desktops; - prestar suporte técnico aos usuários; local: campo grande - rj. horário: de segunda a sexta-feira, das 10h às …"
+ },
+ {
+  "id": "6000440377",
+  "titulo": "Estágio Superior Área de Comunicação/vendas - Rio-2025-24946",
+  "empresa": "ISBET",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440377?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:46Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Estar cursando ensino superior em áreas de comunicação. Informações - Horário: 9:00 às 16:00 - SEGUNDA À SEXTA - Bolsa Auxílio: 1.200  VT - Local: Barra da Tijuca Atividades do estágio: - ATENDIMENTO ON LINE - ORGANIZAÇÃO E CONTROLE DE PLANILHA SUPORTE EM TAREFAS ADM EM RELAÇÃO A ÁREA COMERCIAL - AUXÍLIO NA QUALIFICAÇÃO DE LEADS Tipo de vaga: Estágio Duração do contrato: 6 meses Pagamento: R$1.200,00 por mês Benefícios: - Vale-transporte"
+ },
+ {
+  "id": "6000440373",
+  "titulo": "Estagiário de Contabilidade",
+  "empresa": "Colégio IPA",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440373?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:46Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Buscamos estagiário(a) de Contabilidade para atuação presencial, que queira fazer carreira na área. Daremos todo suporte necessário para o conhecimento técnico. Principais atividades - Apoio nas rotinas de Departamento Pessoal; - Auxiliar na validação de notas fiscais emitidas e recebidas; - Apoiar na conciliação bancária, conferindo e ajustando divergências; - Efetuar ajustes em lançamentos, assegurando que estejam com a natureza correta de acordo com a classificação contábil. Requisitos - Cur…"
+ },
+ {
+  "id": "6000440394",
+  "titulo": "Estágio em Compras com Foco em Análise de Estoque",
+  "empresa": "OXQuim Ingredientes e Aditivos",
+  "local": "Recreio dos Bandeirantes, Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000440394?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:46Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Descrição da vaga: Estamos em busca de um(a) estagiário(a) para atuar com análise e controle de estoque, apoiando as áreas de Logística e Administrativo. A pessoa irá auxiliar no acompanhamento de indicadores, organização de informações, controle de entradas e saídas de materiais, além de suporte em rotinas administrativas relacionadas à área. Pré-requisitos: - Estar cursando Ensino Superior em logística, Administração ou áreas correlatas; - Interesse em atuar com análise de estoque e logística…"
+ },
+ {
+  "id": "6000439814",
+  "titulo": "Estagiário na Área Administrativa - Penha - Sem Experiência",
+  "empresa": "Vencer Recursos Humanos",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000439814?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:41Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Consultoria de Recursos Humanos busca profissional Estagiário na área Administrativa em Rio de Janeiro (Penha). A Vencer Recursos Humanos é uma empresa especializada em soluções de gestão de pessoas. Oferecemos serviços de recrutamento, seleção e consultoria em recursos humanos. Responsabilidades: Suporte ao atendimento a clientes. Contato com clientes. Abertura de contas. Esclarecimento de dúvidas. Apoio às rotinas administrativas. Atuações anteriores em Estagiário em Recursos Humanos, Estagiá…"
+ },
+ {
+  "id": "6000438962",
+  "titulo": "Estagiária Administrativa",
+  "empresa": "Distribuidora",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000438962?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:35Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Cumprimento dos prazos da régua de cobrança. Atendimento ao cliente. Auxílio na área de vendas. Atualização e manutenção dos dados cadastrais dos clientes seja no ERP e / ou nas plataformas de envio de boletos. Auxílio na cobrança de mensalidades e acompanhamento de contratos e comodatos. Auxiliar no acompanhamento de notas fiscais e comprovantes de pagamento. Auxiliar em lançamentos, baixas e conferências financeiras; Tipo de vaga: Estágio Duração do contrato: 6 meses Pagamento: a partir de R$…"
+ },
+ {
+  "id": "6000438976",
+  "titulo": "Analista de Departamento Pessoal Rj",
+  "empresa": "Oceanus",
+  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+  "link": "https://www.adzuna.com.br/details/6000438976?utm_medium=api&utm_source=640194d5",
+  "data_publicacao": "2026-12-11T22:16:35Z",
+  "coletada_em": "2026-12-12 03:08:54",
+  "descricao": "Estamos em busca de Analistas de Departamento Pessoal para fazer parte do nosso time na nossa matriz no RJ. Se você é organizado(a), tem perfil analítico, atenção aos prazos, domina rotinas de folha de pagamento, benefícios, admissão, desligamento e busca um ambiente técnico e colaborativo para se desenvolver, essa vaga é para você! Vem crescer com a gente e fazer a diferença nos bastidores que fazem tudo acontecer! Responsabilidades e atribuições - Realizar o cadastro de admissões de novos col…"
+ },
+ {
   "id": "5998801803",
   "titulo": "Estágio: Administrativa",
   "empresa": null,
@@ -13588,315 +14088,5 @@
   "data_publicacao": "2026-11-12T03:52:16Z",
   "coletada_em": "2026-11-12 18:04:07",
   "descricao": "ATRIBUIÇÕES: Vivência em obras. REQUISITOS: Estar cursando engenharia civil a partir do 7° período. JORNADA: Horário a combinar BENEFÍCIOS: A combinar Vaga aberta e verificada pelo portal Buscar Vagas em parceria com o site Divulga Vagas Brasil."
- },
- {
-  "id": "5961962742",
-  "titulo": "Estagiário(a) Jurídico - Consultivo Tributário | Rio de Janeiro",
-  "empresa": "Programa de Estágio AHEAD",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961962742?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:33:55Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description O AHEAD , programa de estágio do Tauil & Chequer Advogados, abriu uma vaga para Consultivo Tributário no Escritório do Rio de Janeiro! Se você é estudante de Direito e se identifica com a área, não perca esta oportunidade! *Reforçamos que acreditamos na construção e no fortalecimento de ambientes diversos e inclusivos, razão pela qual todas as vagas abertas respeitam nosso compromisso com a diversidade. Responsibilities Prerequisites Cursando graduação em Direito. Disponibilidade pa…"
- },
- {
-  "id": "5961961726",
-  "titulo": "Estagiário(a) de Planejamento| RIO DE JANEIRO/RJ",
-  "empresa": "Estágio Kempetro",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961961726?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:30:59Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Quem Somos Venha estagiar na KEMPETRO. Temos a honra de ocupar o ranking das maiores empresas de engenheira de projetos e consultoria do Norte e Nordeste e estamos entre as maiores do segmento em todo o país.  Nós valorizamos a ética, a diversidade e a inclusão de pessoas. Nosso time é formado por profissionais experientes e comprometidos! Por aqui, você será desafiado(a) em projetos reais, num ambiente inclusivo e inovador. Se você é movido(a) por desafios, essa é a sua chance de f…"
- },
- {
-  "id": "5961961478",
-  "titulo": "Estagiário(a) de Engenharia Elétrica | RIO DE JANEIRO/RJ",
-  "empresa": "Estágio Kempetro",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961961478?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:30:15Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Quem Somos Venha estagiar na KEMPETRO. Temos a honra de ocupar o ranking das maiores empresas de engenheira de projetos e consultoria do Norte e Nordeste e estamos entre as maiores do segmento em todo o país.  Nós valorizamos a ética, a diversidade e a inclusão de pessoas. Nosso time é formado por profissionais experientes e comprometidos! Por aqui, você será desafiado(a) em projetos reais, num ambiente inclusivo e inovador. Se você é movido(a) por desafios, essa é a sua chance de f…"
- },
- {
-  "id": "5961961359",
-  "titulo": "Programa de Estagio - Rio de Janeiro",
-  "empresa": "Huawei",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961961359?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:29:54Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Detalhes da vaga Venha desenvolver sua carreira em uma das maiores empresas globais de tecnologia e telecomunicações! A Huawei está em busca de estudantes que desejam ampliar seus conhecimentos, desenvolver habilidades técnicas e adquirir experiência prática em um ambiente corporativo dinâmico, multicultural e colaborativo. Sobre o Programa de Estágio Nosso programa oferece a oportunidade de participar da rotina de uma empresa global, acompanhar projetos, interagir com profissionais de diferent…"
- },
- {
-  "id": "5961960823",
-  "titulo": "Estagiario De Marketing Trade - Rj",
-  "empresa": "Grupo BFFC",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961960823?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:28:12Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Se você gosta de Marketing, tem interesse por Trade e quer aprender na prática sobre campanhas, materiais de PDV e ações de varejo, essa pode ser a sua próxima oportunidade! Estamos em busca de um Estagiário(a) de Trade Marketing para apoiar as rotinas da área, acompanhando campanhas, materiais, controles e demandas junto a times internos, agências e fornecedores. Responsibilities Apoiar o time de Trade Marketing na organização e acompanhamento das demandas, cronogramas e campanhas.…"
- },
- {
-  "id": "5961960314",
-  "titulo": "Estagiário(a) Contas a Receber | Flamengo - RJ",
-  "empresa": "ViV Saúde Mental e Emocional ",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961960314?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:27:05Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Oportunidade de estágio com foco na atuação no setor administrativo e contas a receber, dando suporte ao Analista da área com foco na melhoria contínua do setor. Responsibilities Apoio no preenchimento dos dados referentes as movimentações bancárias o Fluxo de Caixa. Apoio na conciliação bancária no ERP Tasy. Apoio na criação de relatórios gerenciais Prerequisites Estar cursando ensino superior a partir do 3º período em Administração, Ciências contábeis, e afins; Conhecimentos em Ex…"
- },
- {
-  "id": "5961943034",
-  "titulo": "Estágio Em Técnico De Edificações",
-  "empresa": "Direcional Engenharia",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961943034?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:20:25Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "FAÇA PARTE DO TIME QUE CONSTRÓI SONHOS! O grupo Direcional faz a diferença na vida de milhares de pessoas. Para seguir cumprindo seu propósito, temos um time formado por profissionais brilhantes, com o mesmo objetivo, e você pode ser o próximo talento a integrar nossa equipe, que hoje é referência no mercado. Responsabilidades e atribuições Apoiar nas vistorias de unidades e áreas comuns no pós-obra; Auxiliar no registro e acompanhamento das demandas de assistência técnica; Apoiar na elaboração…"
- },
- {
-  "id": "5961927903",
-  "titulo": "Estágio Comercial | Rio de Janeiro",
-  "empresa": "Trescal",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961927903?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:13:27Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "A Trescal é uma multinacional francesa presente em mais de 30 países e referência global em serviços de calibração e metrologia. Atuamos com excelência para garantir a confiabilidade de equipamentos e processos em diversos setores da indústria. Se você busca desenvolvimento, inovação e um ambiente colaborativo, venha fazer parte do nosso time! Principais Responsabilidades: Atuar ativamente na prospecção de novos clientes e mapeamento de oportunidades de mercado; Realizar o atendimento interno e…"
- },
- {
-  "id": "5961926066",
-  "titulo": "Programa de Estágio Comercial 2026 | C6 Conexão",
-  "empresa": "MB Finance",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961926066?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:13:18Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Programa de Estágio Comercial 2026 | C6 Conexão  Venha fazer parte do projeto C6 Conexão e desenvolva sua carreira em uma operação comercial de alta performance conectada ao mercado financeiro, destaque nacional em excelência e performance por 3 anos consecutivos . Ao longo da experiência, você terá contato direto com rotinas comerciais, relacionamento com empresas, negociações consultivas e soluções financeiras PJ, desenvolvendo habilidades altamente valorizadas pelo mercado. Aqui, buscamos pe…"
- },
- {
-  "id": "5961909205",
-  "titulo": "Analista de RH Sr | Programas de Talentos | Corporativo RJ",
-  "empresa": "Rede D'Or",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961909205?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:09:21Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Se você quer trabalhar com propósito e fazer a diferença na vida das pessoas, seu lugar pode ser aqui. Somos uma rede que acredita no cuidado humanizado, na força do trabalho em equipe e no desenvolvimento contínuo de seus profissionais. Estamos em busca de profissionais para atuar na área de Programa de Talentos , contribuindo para um atendimento seguro, humanizado e alinhado às melhores práticas. Aqui, você fará parte de um time comprometido com a qualidade do cuidado e a experiên…"
- },
- {
-  "id": "5961903340",
-  "titulo": "Estágio Técnico Administrativo",
-  "empresa": "Grupo Guanabara",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961903340?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:04:20Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Detalhes da vaga Estamos em busca de um(a) estagiário(a) para integrar nossa equipe administrativa da oficina, com oportunidade de aprendizado e desenvolvimento profissional, apoiando as rotinas e os processos da área. Principais atividades - Auxiliar na conferência e organização de documentos diversos; - Realizar o preenchimento de requisições de materiais; - Apoiar as rotinas administrativas da área; - Auxiliar no registro e acompanhamento de ordens de serviço."
- },
- {
-  "id": "5961902093",
-  "titulo": "Médico Obstetra - Mabh",
-  "empresa": "Spdm/Pais",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961902093?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T14:03:06Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Realizar consultas e atendimentos médicos, implementar ações para promoção da saúde, solicitar exames, assim como tratamentos. Acompanhar gestações visando o cuidado, segurança e bem-estar da mãe e do feto. Realizar visitas à pacientes internados, avaliando a recuperação dos mesmos e encaminhando para exames e cirurgias, quando necessário. Responsibilities Acompanhar a gestação dos pacientes, solicitando exames, analisando e propondo tratamentos, visando saúde da mãe e do feto; Real…"
- },
- {
-  "id": "5961898450",
-  "titulo": "Estágio em Facilities",
-  "empresa": "Open Labs",
-  "local": "Flamengo, Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961898450?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T13:59:16Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Buscamos uma pessoa estagiária para somar ao nosso time de Facilities! Se você é uma pessoa organizada, proativa, com facilidade para se comunicar e quer aprender na prática como funciona a gestão de infraestrutura e a experiência do ambiente de trabalho, essa oportunidade é para você. Atividades: Apoiar as rotinas administrativas da área; Auxiliar no controle e acompanhamento de contratos de serviços terceirizados (limpeza, manutenção e viagens); Acompanhar fornecedores e prestadores de serviç…"
- },
- {
-  "id": "5961897547",
-  "titulo": "Fgv - Estágio - Administração E Áreas Correlatas",
-  "empresa": "Ciee One Rio de Janeiro",
-  "local": "Catete, Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961897547?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T13:58:13Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "O CIEE Rio em parceria com a FGV busca estudantes de Administração ou áreas correlatas, que estejam cursando entre o 3º e o 6º período, com disponibilidade para estagiar por 6h diárias em Botafogo - RJ."
- },
- {
-  "id": "5961891577",
-  "titulo": "Analista de Dados Jr | Cardiologia D'Or | Corporativo RJ",
-  "empresa": "Rede D'Or",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961891577?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T13:51:06Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Description Se você quer trabalhar com propósito e fazer a diferença na vida das pessoas, seu lugar pode ser aqui. Somos uma rede que acredita no cuidado humanizado, na força do trabalho em equipe e no desenvolvimento contínuo de seus profissionais. Estamos em busca de profissionais para atuar como Analista de Dados, contribuindo para um atendimento seguro, humanizado e alinhado às melhores práticas. Aqui, você fará parte de um time comprometido com a qualidade do cuidado e a experiência do pac…"
- },
- {
-  "id": "5961887065",
-  "titulo": "Estagiário de Engenharia",
-  "empresa": "Contrutora Vitale",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961887065?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T13:47:42Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "ESTÁGIO EM ENGENHARIA Estamos em busca de novos talentos para fazer parte do nosso time! Se você é estudante de Engenharia e está cursando a partir do 3º periodo e deseja desenvolver seus conhecimentos na prática, vivenciar os desafios do mercado da construção civil e construir uma carreira com a gente, essa oportunidade pode ser sua!  Requisitos: Estar cursando Engenharia Civil; Ter disponibilidade para estagiar; Conhecimento em Pacote Office e autocad; Proatividade, organização e vontade de a…"
- },
- {
-  "id": "5961881220",
-  "titulo": "Estagiário(a) Técnico | Rio de Janeiro",
-  "empresa": "Trescal",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961881220?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T13:44:28Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "A Trescal é uma multinacional francesa presente em mais de 30 países e referência global em serviços de calibração e metrologia. Atuamos com excelência para garantir a confiabilidade de equipamentos e processos em diversos setores da indústria. Se você busca desenvolvimento, inovação e um ambiente colaborativo, venha fazer parte do nosso time! Responsabilidades: Suporte na atividade de calibração de instrumentos de medição Suporte à área da qualidade. Escolaridade: Cursando Técnico em (Mecânica…"
- },
- {
-  "id": "5961723402",
-  "titulo": "Analista De Recursos Humanos - Junior/Pleno",
-  "empresa": "FACILITA EMBALAGENS",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961723402?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T11:19:28Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Área e especialização profissional: Recursos Humanos - Recursos Humanos (Generalista) Senioridade: Analista Local de trabalho: Rio de Janeiro, RJ Regime de contratação de tipo Efetivo – CLT Jornada Período Integral A oportunidade: Você vai trabalhar direto com o Gerente Geral, que montou nossa base de cargos e salários e a gamificação de desempenho, e dar suporte à diretoria no dia a dia. Você vai aprender na prática, com mentoria 2x por semana, ao mesmo tempo que assume a rotina de RH. O que v…"
- },
- {
-  "id": "5961596333",
-  "titulo": "ESTÁGIO EM ADMINISTRAÇÃO – RIO DE JANEIRO – RJ",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961596333?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:54Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Atribuições: Contato com fornecedores Conferência de notas fiscais Conferência de boletas Realizar pedido de compras dos materiais para o escritório. Controle de material Envio de material para lojas Envio de documentos para lojas Atualização de relatórios e planilhas de controle Digitar pedidos"
- },
- {
-  "id": "5961596302",
-  "titulo": "ESTÁGIO ADM – RECREIO DOS BANDEIRANTES – RJ – RIO DE JANEIRO – RJ",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961596302?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:54Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Contato com fornecedores Conferência de notas fiscais Conferência de boletas Realizar pedido de compras dos materiais para o escritório. Controle de material Envio de material para lojas Envio de documentos para lojas Atualização de relatórios e planilhas de controle Digitar pedidos"
- },
- {
-  "id": "5961595096",
-  "titulo": "ESTÁGIO ADMINISTRAÇÃO OU CIÊNCIAS CONTÁBEIS – RIO DE JANEIRO – RJ",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961595096?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:45Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Sobre o desafio: Responsável pela conciliação bancária diária; Elaborar e analisar o fluxo de caixa (realizado, orçado e projetado); Realizar operações financeiras com Bancos: agendamento de pagamentos, emissão de boletos, controle de conta corrente, captação de recursos. Organizar e controlar as contas a receber e a pagar de empresas clientes. Controlar todo o processo de gastos e prestação de contas do cartão corporativo dos executivos dos clientes. Cobrança de clientes inadimplentes. Control…"
- },
- {
-  "id": "5961594021",
-  "titulo": "ESTÁGIO PEDAGÓGICO (45257)",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961594021?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:34Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Auxiliar as crianças no desenvolvimento das atividades do método de estudo; Apoio nas rotinas administrativas e pedagógicas, atendimento ao público (pais e alunos); Organização de materiais didáticos e suporte ao funcionamento da unidade."
- },
- {
-  "id": "5961594043",
-  "titulo": "ESTÁGIO EM DESIGN DE INTERIORES (19359)",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961594043?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:34Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Atendimento ao cliente para apresentar projetos e produtos para ambientes infantis; Auxiliar no desenvolvimento e detalhamento de projeto; Auxiliar na modelagem e renderização de imagens no Sketchup."
- },
- {
-  "id": "5961594031",
-  "titulo": "ESTÁGIO CONTÁBIL (48147)",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961594031?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:34Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Emissão de notas fiscais; Atendimento clientes por whatsapp; Controle de prazos e planilhas."
- },
- {
-  "id": "5961593988",
-  "titulo": "ESTÁGIO PARA ENSINO MÉDIO (43650)",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961593988?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:33Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Correção de material didático; Lançamento e controle do material; Auxílio atendimento / Orientação aos alunos de alfabetização (crianças)."
- },
- {
-  "id": "5961593922",
-  "titulo": "ESTÁGIO ADMINISTRATIVO (17490)",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961593922?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:33Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Alimentação de planilhas, cadastro de imóveis, atendimento telefônico, acompanhar e responder emails, arquivo de documentos e demais serviços administrativos"
- },
- {
-  "id": "5961593778",
-  "titulo": "ESTAGIÁRIO ADMINISTRATIVO",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961593778?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:32Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Auxiliar no processo de cotação de preços com fornecedores; Apoiar na análise de propostas e na seleção de fornecedores; Acompanhar e atualizar os pedidos de compra no sistema da empresa; Manter contato com fornecedores para esclarecimento de dúvidas e negociação; Auxiliar no controle de estoque e demandas de produtos; Participar de reuniões de planejamento de compras; Realizar pesquisas de mercado para identificação de novos fornecedores e produtos."
- },
- {
-  "id": "5961593739",
-  "titulo": "ESTÁGIO YPÊ 2027 - RJ",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961593739?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:32Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Com o Programa de Estágio Ypê, você vai atuar em desafios reais, contar com o apoio de lideranças preparadas e ter acesso a oportunidades que impulsionam o seu desenvolvimento. Aqui, tradição e inovação caminham juntas para cuidar das pessoas e do planeta e para preparar você para o futuro. Venha viver uma experiência que transforma: aprender na prática, se desenvolver com protagonismo e fazer parte de uma empresa 100% brasileira, presente em milhões de lares!"
- },
- {
-  "id": "5961593338",
-  "titulo": "ESTÁGIO ARQUITETURA RJ",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961593338?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:29Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "EXPERIÊNCIA PREVIA EM INTERIORES AGILIDADE EM SKETCH UP CONHECIMENTO EM AUTOCAD E OFFICE"
- },
- {
-  "id": "5961593295",
-  "titulo": "ESTÁGIO PARA JOVENS DO ENSINO MÉDIO",
-  "empresa": null,
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961593295?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T10:02:29Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "• Auxílio com atendimento ao público • Auxílio com organização da loja"
- },
- {
-  "id": "5961248066",
-  "titulo": "Estgio em Engenharia",
-  "empresa": "Safran",
-  "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-  "link": "https://www.adzuna.com.br/details/5961248066?utm_medium=api&utm_source=640194d5",
-  "data_publicacao": "2026-11-11T03:59:32Z",
-  "coletada_em": "2026-11-11 17:49:37",
-  "descricao": "Estágio em Engenharia Detalhe da oferta Informações gerais Entidade A Safran é um grupo internacional de alta tecnologia que atua nos setores aeronáutico (propulsão, equipamentos e interiores), espacial e de defesa. Sua missão é contribuir de forma sustentável para um mundo mais seguro, onde o transporte aéreo se torne cada vez mais respeitoso com o meio ambiente, mais confortável e mais acessível. Presente em todos os continentes, o Grupo emprega 110.000 colaboradores e alcançou uma receita de…"
  }
 ]
